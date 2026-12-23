@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>项目库 · Projects Archive</title>
-<meta name="description" content="个人项目归档索引：AI 智能体、小游戏、科学计算、写作工程与自动化工具。">
+<meta name="description" content="个人项目归档索引：AI 智能体、小游戏、科学计算、写作工程、自动化工具、数字典藏、互动叙事与游戏原型。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308090c'/%3E%3Cpath d='M9 22V10h4l3 6 3-6h4v12' stroke='%23e0a96d' stroke-width='2.2' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
   :root{
@@ -210,15 +210,16 @@
 <main>
   <section class="hero wrap">
     <div class="eyebrow">est. 2025 — 2026 · personal</div>
-    <h1>一个人写给自己的<br><em>七个仓库</em></h1>
+    <h1>一个人写给自己的<br><em>十个仓库</em></h1>
     <p class="lede">
-      从 AI 智能体到纯前端小游戏，从黑洞光线追踪到长篇小说排版流水线。
-      这里是从本地近二十个项目目录里挑出来、按主题重新归档的那一部分。
+      从 AI 智能体到纯前端小游戏，从黑洞光线追踪到长篇小说排版流水线；
+      再到数字典藏、元网页叙事、叙事游戏原型与一套中医脉诊信号实验。
+      这里是从本地三十多个项目目录里挑出来、按主题重新归档的那一部分。
     </p>
     <div class="stats">
-      <div class="stat"><b>7</b><span>repositories</span></div>
-      <div class="stat"><b>32</b><span>projects</span></div>
-      <div class="stat"><b>3,880</b><span>files</span></div>
+      <div class="stat"><b>10</b><span>repositories</span></div>
+      <div class="stat"><b>57</b><span>projects</span></div>
+      <div class="stat"><b>5,979</b><span>files</span></div>
       <div class="stat"><b>MIT</b><span>license</span></div>
     </div>
   </section>
@@ -227,7 +228,7 @@
     <div class="sec-head">
       <div class="kicker">01 — 索引</div>
       <h2>主题分册</h2>
-      <p class="note">每个仓库是一个主题，内部保持各子项目独立成目录，可以单独取用。仓库均为私有，链接需要登录对应账号。</p>
+      <p class="note">十个仓库按主题分册：前七个是第一批（AI、小游戏、仿真、科学、MATLAB、写作、工具），后三个是第二批（数字典藏、互动叙事、叙事游戏）。每个仓库内部保持子项目独立成目录，可单独取用；项目仓库均为私有，链接需要登录对应账号。</p>
     </div>
     <div class="grid" id="grid"></div>
   </section>
@@ -272,53 +273,229 @@
 <script>
 const REPOS = [
   {
-    id:"ai-agents", name:"AI Agents", cn:"智能体与本地大模型应用", num:"01",
-    desc:"把大模型做成能干活的东西：一个会「学人」的本地聊天室，一个会「查故障」的多智能体诊断系统。",
-    tags:["Python","LLM","Multi-Agent","Local-first"],
-    items:["AI 人聊天 · 人格学习聊天室","Abaqus 仿真故障多智能体诊断"],
-    files:58, mb:"0.2"
+    "id": "ai-agents",
+    "name": "AI Agents",
+    "cn": "智能体与本地大模型应用",
+    "num": "01",
+    "desc": "把大模型做成能干活的东西：一个会「学人」的本地聊天室，一个会「查故障」的多智能体诊断系统。",
+    "tags": [
+      "Python",
+      "LLM",
+      "Multi-Agent",
+      "Local-first"
+    ],
+    "items": [
+      "AI 人聊天 · 人格学习聊天室",
+      "Abaqus 仿真故障多智能体诊断"
+    ],
+    "files": 58,
+    "mb": "0.25"
   },
   {
-    id:"mini-games", name:"Mini Games", cn:"纯前端小游戏与解谜合集", num:"02",
-    desc:"一百多款打开就能玩的小游戏与互动解谜小说。零依赖、零外部素材、可离线运行，双击 index.html 即玩。",
-    tags:["HTML5","Canvas","Web Audio","Offline"],
-    items:["迷你游戏博物馆 · 51 款","鲸鱼游戏集 · 49 款","狼人杀 · 多 Agent 联机","克苏鲁解谜两部","四个单文件策略/解谜"],
-    files:389, mb:"1.7"
+    "id": "mini-games",
+    "name": "Mini Games",
+    "cn": "纯前端小游戏与解谜合集",
+    "num": "02",
+    "desc": "一百多款打开就能玩的小游戏与互动解谜小说。零依赖、零外部素材、可离线运行，双击 index.html 即玩。",
+    "tags": [
+      "HTML5",
+      "Canvas",
+      "Web Audio",
+      "Offline"
+    ],
+    "items": [
+      "迷你游戏博物馆 · 51 款",
+      "鲸鱼游戏集 · 49 款",
+      "狼人杀 · 多 Agent 联机",
+      "克苏鲁解谜两部",
+      "四个单文件策略/解谜"
+    ],
+    "files": 389,
+    "mb": "1.69"
   },
   {
-    id:"simulation-lab", name:"Simulation Lab", cn:"模拟、生成器与物理可视化", num:"03",
-    desc:"从多智能体文明演化到黑洞光线追踪、大气光学建模：一批可运行、可复现、可验证的计算实验。",
-    tags:["Python","Physics","Simulation","Visualization"],
-    items:["civ-sim · 多智能体文明模拟","黑洞测地线光追渲染器","幻昼 · 大气光学模型","人类文明年轮 · 5016 条事件","神曲·地狱篇 文字冒险","梦境日记解析器","逻辑谜题生成器（求解器校验）","博物馆国宝全书生成器","silentstar · 文字游戏引擎"],
-    files:639, mb:"112.5"
+    "id": "simulation-lab",
+    "name": "Simulation Lab",
+    "cn": "模拟、生成器与物理可视化",
+    "num": "03",
+    "desc": "从多智能体文明演化到黑洞光线追踪、大气光学建模：一批可运行、可复现、可验证的计算实验。",
+    "tags": [
+      "Python",
+      "Physics",
+      "Simulation",
+      "Visualization"
+    ],
+    "items": [
+      "civ-sim · 多智能体文明模拟",
+      "黑洞测地线光追渲染器",
+      "幻昼 · 大气光学模型",
+      "人类文明年轮 · 5016 条事件",
+      "神曲·地狱篇 文字冒险",
+      "梦境日记解析器",
+      "逻辑谜题生成器（求解器校验）",
+      "博物馆国宝全书生成器",
+      "silentstar · 文字游戏引擎"
+    ],
+    "files": 639,
+    "mb": "62.2"
   },
   {
-    id:"science-lab", name:"Science Lab", cn:"航空航天与工程仿真", num:"04",
-    desc:"被 AI 带着跑出来的工程计算实验：FEniCS 有限元、量子力学数值实验、气动流场计算、喷管特征线法设计，以及 Abaqus 经典算例。",
-    tags:["Abaqus","FEniCS","CFD","MATLAB"],
-    items:["AI 带我畅游科学 · 有限元/量子/气动","Abaqus 经典例题集 · 曲柄/切削/声辐射"],
-    files:171, mb:"35.7"
+    "id": "science-lab",
+    "name": "Science Lab",
+    "cn": "科学计算与工程仿真",
+    "num": "04",
+    "desc": "被 AI 带着跑出来的科学与工程计算实验：FEniCS 有限元、量子力学数值实验、气动流场、喷管设计、中医脉诊信号分析（非医疗）与 Abaqus 经典算例。",
+    "tags": [
+      "Abaqus",
+      "FEniCS",
+      "CFD",
+      "MATLAB",
+      "信号分析"
+    ],
+    "items": [
+      "AI 带我畅游科学 · 有限元/量子/气动",
+      "Abaqus 经典例题集 · 曲柄/切削/声辐射",
+      "中医电子把脉微型系统 · 脉诊信号仿真与八维评分（非诊断）"
+    ],
+    "files": 211,
+    "mb": "33.0"
   },
   {
-    id:"matlab-audio", name:"MATLAB Audio", cn:"乐谱演奏与图像批处理", num:"05",
-    desc:"两个纯 MATLAB 的作品：一个把 MusicXML/MIDI 乐谱变成钢琴演奏与可打印曲谱，一个做照片锐化与自动分拣。",
-    tags:["MATLAB","合成器","MusicXML","图像处理"],
-    items:["钢琴项目 · 自动演奏 + 简谱/五线谱导出","图像工具 · 批量锐化与分拣"],
-    files:71, mb:"0.6"
+    "id": "matlab-audio",
+    "name": "MATLAB Audio",
+    "cn": "乐谱演奏与图像批处理",
+    "num": "05",
+    "desc": "两个纯 MATLAB 的作品：一个把 MusicXML/MIDI 乐谱变成钢琴演奏与可打印曲谱，一个做照片锐化与自动分拣。",
+    "tags": [
+      "MATLAB",
+      "合成器",
+      "MusicXML",
+      "图像处理"
+    ],
+    "items": [
+      "钢琴项目 · 自动演奏 + 简谱/五线谱导出",
+      "图像工具 · 批量锐化与分拣"
+    ],
+    "files": 71,
+    "mb": "0.62"
   },
   {
-    id:"writing-and-notes", name:"Writing & Notes", cn:"长篇小说与知识手册", num:"06",
-    desc:"写作工程化的一批产物：小说正文与排版流水线、一部 AI 哲学书的写作大纲、一套地理辨识手册。",
-    tags:["Writing","python-docx","Publishing","Docs"],
-    items:["小说作品（三部）","小说排版工具链 · 文本转 PDF","AI 哲学书稿工程 · 项目圣经","GeoGuessr 全球辨识手册"],
-    files:2398, mb:"63.8"
+    "id": "writing-and-notes",
+    "name": "Writing & Notes",
+    "cn": "长篇小说与知识手册",
+    "num": "06",
+    "desc": "写作工程化的一批产物：小说正文与排版流水线、一部 AI 哲学书的写作大纲、一套地理辨识手册。",
+    "tags": [
+      "Writing",
+      "python-docx",
+      "Publishing",
+      "Docs"
+    ],
+    "items": [
+      "小说作品（三部）",
+      "小说排版工具链 · 文本转 PDF",
+      "AI 哲学书稿工程 · 项目圣经",
+      "GeoGuessr 全球辨识手册"
+    ],
+    "files": 2398,
+    "mb": "63.9"
   },
   {
-    id:"tools-and-automation", name:"Tools & Automation", cn:"个人自动化工具", num:"07",
-    desc:"给自己造的两件基础设施：一个全自动写日记的双端系统，一个不存图片只存配方的无限壁纸引擎。",
-    tags:["Kotlin","Android","Python","Privacy"],
-    items:["AutoDiary · 安卓采集 + PC 写作","织色 Tessera · 无限壁纸（安卓/桌面）"],
-    files:154, mb:"3.8"
+    "id": "tools-and-automation",
+    "name": "Tools & Automation",
+    "cn": "个人自动化工具",
+    "num": "07",
+    "desc": "给自己造的三件基础设施：全自动写日记的双端系统、不存图片只存配方的无限壁纸引擎、把闲置安卓旧手机变成的桌面相框。",
+    "tags": [
+      "Kotlin",
+      "Android",
+      "Python",
+      "Privacy",
+      "Termux"
+    ],
+    "items": [
+      "AutoDiary · 安卓采集 + PC 写作",
+      "织色 Tessera · 无限壁纸（安卓/桌面）",
+      "AI 桌面相框 · Termux 相册索引 + 网页服务"
+    ],
+    "files": 161,
+    "mb": "3.88"
+  },
+  {
+    "id": "web-archives",
+    "name": "Web Archives",
+    "cn": "数字典藏、互动百科与可视化图谱",
+    "num": "08",
+    "desc": "一批可以离线打开的数字展馆、知识图谱与数据可视化页面：从县域非事件辞典、椰叶志、诗词古文观止，到跨文化恶灵图鉴与人口资产分布图谱。",
+    "tags": [
+      "HTML5",
+      "Vite",
+      "React",
+      "离线",
+      "知识图谱"
+    ],
+    "items": [
+      "县域非事件辞典 · 59 卷正文 + 互动舆图",
+      "椰叶志 · 170 条叶片图谱",
+      "本草方剂 · 363 味药材 / 223 首方剂",
+      "语言博物馆 · 单文件互动展馆",
+      "云态分类簿 · 粒子云互动网页",
+      "雨型分类簿 · 9 种雨型标本",
+      "水波形态观测台 · GPU 水波仿真",
+      "碑上光阴 · 文字磨损模拟器",
+      "诗词古文观止 · 离线诗词库",
+      "上海生存手记 · 毕业落地手册",
+      "渊灵志 · 285 条真实物种 + 20 条架空恶灵",
+      "恶灵手册 · 137 条跨文化恶灵图鉴",
+      "中国人口资产排名分布（示意）· 多层 LOD 可视化"
+    ],
+    "files": 1749,
+    "mb": "124.9"
+  },
+  {
+    "id": "meta-web-narratives",
+    "name": "Meta Web Narratives",
+    "cn": "互动叙事与元网页实验",
+    "num": "09",
+    "desc": "以网页为媒介的互动叙事、元网页与轻实验：404 国家、浏览器历史考古、漂移导航、陌生人留言瓶、凌晨便利店、逃跑的滚动条、诡异电商与生日盲盒。",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "互动叙事",
+      "元网页"
+    ],
+    "items": [
+      "404 国家 · 未抵达处档案室",
+      "浏览器历史考古 · 你本来的人生线",
+      "漂移导航 · 地图导航认知偏移",
+      "陌生人留言瓶 · 来自未来住户的回信",
+      "凌晨便利店 · 客群画像生成器",
+      "逃跑的滚动条 · 元网页视觉实验",
+      "诡异电商 · 猜你喜欢",
+      "生日盲盒 · 五道谜题的五份惊喜"
+    ],
+    "files": 253,
+    "mb": "9.54"
+  },
+  {
+    "id": "story-games",
+    "name": "Story Games",
+    "cn": "叙事游戏原型",
+    "num": "10",
+    "desc": "两款叙事驱动的游戏原型：俯视角双摇杆 Roguelike《蚀巢：灰烬摇篮》，以及以学校为地图的 14 天文字冒险《十四天》。",
+    "tags": [
+      "Phaser 3",
+      "Roguelike",
+      "TypeScript",
+      "Vite"
+    ],
+    "items": [
+      "蚀巢：灰烬摇篮 · 俯视角双摇杆 Roguelike",
+      "十四天 · 校园 AI 文字冒险"
+    ],
+    "files": 50,
+    "mb": "1.44"
   }
 ];
 
